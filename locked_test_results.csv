@@ -1,0 +1,4 @@
+dataset_id,selected_model,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+business_intent,multinomial_nb,1.0,1.0,1.0,1.0,1.0
+enron_spam,multinomial_nb,1.0,1.0,1.0,1.0,1.0
+spamassassin,multinomial_nb,1.0,1.0,1.0,1.0,1.0
